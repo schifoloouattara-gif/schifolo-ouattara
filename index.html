@@ -53,7 +53,7 @@ nav .lk a:hover::after{width:100%}
  nav .lk a{padding:12px 0;font-size:16px;border-bottom:1px solid var(--rule)}
  nav.op .bg span:nth-child(1){transform:translateY(7px) rotate(45deg)}nav.op .bg span:nth-child(2){opacity:0}nav.op .bg span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}}
 </style>
-<nav id="nav"><div class="w"><b>Schifolo Ouattara</b><div class="lk"><a href="#expertise">Expertise</a><a href="#publications">Articles</a><a href="#realisations">Réalisations</a><a href="#parcours">Parcours</a><a href="#certificats">Diplômes</a><a href="#competences">Compétences</a><a href="#terrain">Terrain</a><a href="#contact">Contact</a></div><button class="bg" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
+<nav id="nav"><div class="w"><b>Schifolo Ouattara</b><div class="lk"><a href="#expertise">Expertise</a><a href="#publications">Articles</a><a href="#realisations">Réalisations</a><a href="#parcours">Parcours</a><a href="#certificats">Diplômes</a><a href="#competences">Compétences</a><a href="#terrain">Terrain</a><a href="#avis">Commentaires</a><a href="#contact">Contact</a></div><button class="bg" aria-label="Menu"><span></span><span></span><span></span></button></div></nav>
 
 <style>
 .hero{background:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
@@ -307,10 +307,25 @@ nav .lk a:hover::after{width:100%}
 
 
 <style>
+#avis{background:#fff}
+#avis .lead{color:var(--mute);max-width:62ch;margin:0 0 22px}
+.gbox{border:1px solid var(--rule);border-radius:16px;padding:clamp(14px,3vw,28px);background:#fff;box-shadow:0 12px 30px rgba(11,61,65,.06)}
+</style>
+<section id="avis"><div class="w">
+<h2 class="rv">Réactions et commentaires</h2>
+<p class="lead rv">Une remarque sur un article, une question ou un simple encouragement ? Laissez un commentaire ou une réaction.</p>
+<div class="gbox rv"><div class="giscus"></div></div>
+<script src="https://giscus.app/client.js" data-repo="schifoloouattara-gif/schifolo-ouattara" data-repo-id="R_kgDOWaiArA" data-category="Announcements" data-category-id="DIC_kwDOWaiArM4DN87W" data-mapping="specific" data-term="Réactions au portfolio de Schifolo Ouattara" data-strict="1" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="fr" data-loading="lazy" crossorigin="anonymous" async></script>
+</div></section>
+<style>
 #contact{background:var(--soft)}
 #contact .box{background:#fff;border:1px solid var(--rule);border-radius:18px;padding:clamp(22px,4vw,40px);box-shadow:0 14px 34px rgba(11,61,65,.07)}
 #contact p{color:var(--mute);max-width:62ch}
 #contact a{color:var(--teal);font-weight:600;word-break:break-word}
+.mform{max-width:640px}.mrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.mform input,.mform textarea{width:100%;box-sizing:border-box;font:inherit;padding:12px 14px;border:1px solid var(--rule);border-radius:10px;background:#fff}
+.mform input:focus,.mform textarea:focus{outline:2px solid #cfe3e4;border-color:var(--teal)}
+@media(max-width:560px){.mrow{grid-template-columns:1fr}}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:0 0 28px;text-align:center}
 </style>
 <section id="contact"><div class="w"><div class="box rv">
@@ -319,6 +334,17 @@ footer{background:var(--soft);color:var(--mute);font-size:14px;padding:0 0 28px;
 <p>E-mail : <a href="mailto:schifoloouattara@gmail.com">schifoloouattara@gmail.com</a></p>
 <p>Téléphone : <a href="tel:+2250555931593">+225 05 55 93 15 93</a> / <a href="tel:+2250748397682">+225 07 48 39 76 82</a></p>
 <p>Abidjan, Côte d'Ivoire</p>
+<h3 style="margin:26px 0 10px;color:var(--teal)">Me laisser un message</h3>
+<form class="mform" action="https://formsubmit.co/schifoloouattara@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://schifoloouattara-gif.github.io/schifolo-ouattara/?merci=1#contact">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div class="mrow"><input name="nom" placeholder="Votre nom" required><input type="email" name="email" placeholder="Votre e-mail" required></div>
+<textarea name="message" rows="4" placeholder="Votre message" required></textarea>
+<button class="btn" type="submit" style="margin-top:12px">Envoyer</button>
+<p id="merci" hidden style="color:var(--teal);font-weight:600;margin-top:10px">Merci, votre message a bien été envoyé.</p>
+</form>
 <p style="margin-top:22px"><b style="color:var(--ink)">Mon CV</b></p>
 <p><a href="CV_Schifolo_Ouattara_FR.pdf">CV en français (PDF)</a> · <a href="CV_Schifolo_Ouattara_EN.pdf">CV in English (PDF)</a> · <a href="CV_Schifolo_Ouattara_FR.docx">Français (Word)</a> · <a href="CV_Schifolo_Ouattara_EN.docx">English (Word)</a></p>
 </div></div></section>
@@ -333,6 +359,7 @@ function count(el){var n=+el.dataset.n,i=0,t=setInterval(function(){i++;el.textC
 var Y=new Date().getFullYear();document.getElementById('yr').textContent=Y;
 (function(){var k='schifolo-ouattara-site',key='visites-'+Y,done=false;try{done=sessionStorage.getItem('v'+Y)}catch(e){}
 fetch('https://abacus.jasoncameron.dev/'+(done?'get':'hit')+'/'+k+'/'+key).then(function(r){return r.json()}).then(function(d){if(d&&d.value!=null){document.getElementById('vy').textContent=Y;document.getElementById('vn').textContent=d.value.toLocaleString('fr-FR');document.getElementById('vis').hidden=false;try{sessionStorage.setItem('v'+Y,'1')}catch(e){}}}).catch(function(){})})();
+if(/merci=1/.test(location.search)){var m=document.getElementById('merci');if(m)m.hidden=false}
 var rd=document.getElementById('reader'),rt=rd.querySelector('.rtxt');
 function openA(id){var t=document.getElementById('t-'+id);if(!t)return;rt.innerHTML=t.innerHTML;rd.scrollTop=0;if(rd.showModal)rd.showModal();else rd.setAttribute('open','');history.replaceState(null,'','#'+id)}
 document.querySelectorAll('.aopen').forEach(function(b){b.onclick=function(){openA(b.dataset.a)}});
