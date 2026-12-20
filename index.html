@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Schifolo Ouattara</title>
 <meta name="claude:search" content="Portfolio personnel d'un ingénieur en génie électrique et énergétique. La page présente son parcours, ses domaines d'expertise, ses réalisations, sa formation et un moyen de le contacter. Style sobre, fond blanc avec bandeau sombre et schéma unifilaire illustré. Aussi appelé site CV, page de présentation professionnelle.">
@@ -251,16 +252,28 @@ nav .lk a:hover::after{width:100%}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips span{background:#eef5f5;padding:6px 12px;border-radius:16px;font-size:14px}
 .cols p{margin:0 0 8px;color:var(--mute)}
+.cmain{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.cside{display:flex;flex-direction:column;gap:22px}.cside .cbox:first-child{flex:1}
+.crow{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.cbox{border:1px solid var(--rule);border-radius:14px;padding:24px;background:#fff;transition:box-shadow .3s,transform .3s}
+.cbox:hover{box-shadow:0 12px 26px rgba(11,61,65,.08);transform:translateY(-3px)}
+.cbox h3{font-size:20px;color:var(--teal);margin:0 0 14px}
+.cbox p{margin:0 0 6px;color:var(--mute)}
+.cbox .sub{font-size:14px;font-weight:600;color:var(--ink);margin:14px 0 8px}.cbox h3+.sub{margin-top:0}
+.cbox .chips span{font-size:14.5px;padding:7px 13px}
+@media(max-width:820px){.cmain,.crow{grid-template-columns:1fr}}
 </style>
 <section id="competences"><div class="w">
 <h2 class="rv">Compétences et outils</h2>
-<div class="cols">
-<div class="rv"><h3>Domaines techniques</h3><div class="chips"><span>Réseaux HTA/BT</span><span>Dimensionnement mécanique des lignes</span><span>Postes sources HTB/HTA et HTA/BT</span><span>Protections électriques</span><span>Installations bâtiment et industrie</span><span>Éclairage public</span><span>Bornes de recharge</span><span>Solaire résidentiel et C&I</span><span>Pompage solaire</span><span>Stockage par batteries</span><span>Audit et efficacité énergétique</span><span>Conformité normative</span><span>Étude d'impact environnemental</span><span>Bilan et crédits carbone</span><span>Cartographie des réseaux</span><span>Gestion de projet</span></div></div>
-<div class="rv"><h3>Logiciels</h3><div class="chips"><span>DIgSILENT PowerFactory</span><span>Caneco BT</span><span>X-Relais</span><span>XL PRO3</span><span>AutoCAD</span><span>QElectroTech</span><span>QGIS</span><span>DIALux</span><span>PVsyst</span><span>MS Project</span><span>Excel avancé</span></div></div>
-<div class="rv"><h3>Langues</h3><p>Français : langue maternelle</p><p>Anglais : intermédiaire B1 (TOEIC)</p><p>Allemand : débutant</p>
-<h3 style="margin-top:18px">Qualités</h3><p>Esprit d'analyse et de synthèse, sens des responsabilités, organisation, capacité d'adaptation, autonomie.</p></div>
-<div class="rv"><h3>Centres d'intérêt</h3><p>Politique de l'énergie, nouvelles technologies, découverte scientifique, programmation, lecture, football.</p>
-<h3 style="margin-top:18px">Mobilité</h3><p>Mobilité internationale. Permis A et B.</p></div>
+<div class="cmain">
+<div class="cbox rv"><h3>Domaines techniques</h3><div class="chips"><span>Réseaux HTA/BT</span><span>Dimensionnement mécanique des lignes</span><span>Postes sources HTB/HTA et HTA/BT</span><span>Protections électriques</span><span>Installations bâtiment et industrie</span><span>Éclairage public</span><span>Bornes de recharge</span><span>Solaire résidentiel et C&I</span><span>Pompage solaire</span><span>Stockage par batteries</span><span>Audit et efficacité énergétique</span><span>Conformité normative</span><span>Étude d'impact environnemental</span><span>Bilan et crédits carbone</span><span>Cartographie des réseaux</span><span>Gestion de projet</span></div></div>
+<div class="cside"><div class="cbox rv"><h3>Logiciels</h3><p class="sub">Calcul et simulation de réseaux</p><div class="chips"><span>DIgSILENT PowerFactory</span><span>Caneco BT</span><span>X-Relais</span><span>XL PRO3</span></div><p class="sub">Dessin, éclairage et cartographie</p><div class="chips"><span>AutoCAD</span><span>QElectroTech</span><span>DIALux</span><span>QGIS</span></div><p class="sub">Solaire, données et gestion de projet</p><div class="chips"><span>PVsyst</span><span>Excel avancé</span><span>MS Project</span></div></div>
+<div class="cbox rv"><h3>Langues</h3><p>Français : langue maternelle</p><p>Anglais : intermédiaire B1 (TOEIC)</p><p>Allemand : débutant</p></div></div>
+</div>
+<div class="crow">
+<div class="cbox rv"><h3>Qualités</h3><p>Esprit d'analyse et de synthèse, sens des responsabilités, organisation, capacité d'adaptation, autonomie, encadrement d'équipe.</p></div>
+<div class="cbox rv"><h3>Centres d'intérêt</h3><p>Politique de l'énergie, nouvelles technologies, découverte scientifique, programmation, lecture, football.</p></div>
+<div class="cbox rv"><h3>Mobilité</h3><p>Mobilité internationale.</p><p>Permis de conduire A et B.</p></div>
 </div>
 </div></section>
 <style>
@@ -269,8 +282,13 @@ nav .lk a:hover::after{width:100%}
 .art{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px;padding-bottom:26px;border-bottom:1px solid var(--rule)}
 .art img{width:100%;border-radius:6px;display:block}
 .art .t{font-size:22px;margin:0 0 10px}
-.art h3:not(.t){font-size:18px;margin:18px 0 6px;color:var(--teal)}
-.art p{max-width:68ch;margin:0 0 10px}
+.art h3:not(.t){font-size:19px;margin:26px 0 10px;color:var(--teal);padding-left:12px;border-left:3px solid var(--acc)}
+.art p{max-width:none;margin:0 0 14px;text-align:justify;text-justify:inter-word;hyphens:manual;line-height:1.75;font-size:16.5px;color:#2b3035}
+.art details[open]{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:8px 30px 22px;margin-top:6px;box-shadow:0 10px 26px rgba(11,61,65,.06)}
+.art details[open] summary{border-bottom:1px solid var(--rule);margin-bottom:18px}
+.art details>p:first-of-type{font-size:17.5px;color:var(--ink)}
+.art details>p:first-of-type::first-letter{float:left;font-family:"Libre Caslon Text",Georgia,serif;font-size:3.1em;line-height:.9;padding:4px 8px 0 0;color:var(--teal)}
+@media(max-width:640px){.art details[open]{padding:6px 16px 16px}.art p{font-size:16px;line-height:1.7}}
 .art summary{cursor:pointer;color:var(--teal);font-weight:600;padding:8px 0}
 @media(max-width:640px){.art{grid-template-columns:1fr}}
 </style>
